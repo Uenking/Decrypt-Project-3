@@ -24,7 +24,7 @@ public class Cipher {
     private static final char UPPER_A = 'A';
     /** Code point for lowercase 'a', used as base for a-z. */
     private static final char LOWER_A = 'a';
-    /** Exact usage text required by the spec. */
+    /** usage text. */
     private static final String USAGE = "Usage: java -cp bin Cipher {-e|-d} {1-25} infile outfile";
 
     /**
